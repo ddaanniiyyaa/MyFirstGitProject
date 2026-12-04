@@ -1,3 +1,5 @@
 # MyFirstGitProject
 
-This is my AICT Lab Git and GitHub assignment.
+## Getting Started
+
+Place your work in the drafts/ folder.
